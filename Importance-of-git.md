@@ -3,15 +3,25 @@ Git is the most commonly used version control system. Git tracks the changes you
 
 ## Basic commands to use:
 git status - to find where you are now and data about opened branch
+
 git branch - list all of the branches in your repository (also shows where you are)
+
 git add "name of the file" - command adds a change in the working directory to the staging area (if one file was modified)
+
 git add . - command adds a change in the working directory to the staging area
+
 git commit - commit without a message 
+
 git commit -m "text"- commit with message
+
 git push - command is used to transfer or push the commit, which is made on a local branch in your computer to a remote repository
+
 git check out -b "name of the branch" - command to create new branch
+
 git checkout "name of the branch" - change the branch
+
 git pull - update local repository
+
 git branch --delete "name of the branch" - delete the branch 
 
 ## Useful links:
