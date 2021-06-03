@@ -12,15 +12,15 @@ _git add ._ - command adds a change in the working directory to the staging area
 
 _git commit_ - commit without a message 
 
-_git commit -m_ "text"- commit with message
+_git commit -m_ "text" - commit with message
 
-_git push _- command is used to transfer or push the commit, which is made on a local branch in your computer to a remote repository
+_git push_ - command is used to transfer or push the commit, which is made on a local branch in your computer to a remote repository
 
 _git check out -b "name of the branch"_ - command to create new branch
 
 _git checkout "name of the branch"_ - change the branch
 
-_git pull _- update local repository
+_git pull_ - update local repository
 
 _git branch --delete "name of the branch"_ - delete the branch 
 
