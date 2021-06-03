@@ -2,7 +2,7 @@ Git is the most commonly used version control system. Git tracks the changes you
 
 
 ## Basic commands to use:
-git status - to find where you are now and data about opened branch
+_git status_ - to find where you are now and data about opened branch
 
 git branch - list all of the branches in your repository (also shows where you are)
 
