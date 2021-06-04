@@ -11,6 +11,7 @@
 After you've committed the change to your branch create a Pull request (PR) with the same name as your branch and wait for a feedback from a reviewer. Don't forget to associate your PR with an issue!
 
 **HOW TO REVIEW**
+
 If you've been asked to review some PR:
 1. Switch to the corresponding branch (the PR's title should contain the branch's name);
 2. Open the corresponding issue and understand what had to be done;
