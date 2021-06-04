@@ -17,5 +17,5 @@ If you've been asked to review some PR:
 2. Open the corresponding issue and understand what had to be done;
 3. Check the completed work and make sure everything in the description is done;
 4. Test for side-effects (such as errors, misbehavior, bugs etc);
-5. If everything is all right, approve the PR by pressing leaving the corresponding comment for the PR;
-6. If something is wrong, leave the corresponding comment in the PR's comment section;
+5. If everything is all right, approve the PR by pressing leaving the corresponding comment for the PR and ask a team lead to do the second review (team leads are: @antomatskev);
+6. If anything is wrong, leave the corresponding comment in the PR's comment section;
